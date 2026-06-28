@@ -84,9 +84,9 @@ El manual de documentación interactivo detallado con los requisitos del servido
 
 ---
 
-## 🤝 Autor y Adaptación de Código
+## 🤝 Autor y Trayectoria
 
-Este proyecto ha sido adaptado y optimizado por:
+Este proyecto fue **iniciado en 2018** por **José Luis Choquevillca** y ha sido adaptado, mantenido y optimizado progresivamente hasta su versión actual:
 
 👤 **José Luis Choquevillca**
 
