@@ -1,0 +1,20 @@
+@import "~vue-select/src/scss/vue-select.scss";
+@import "~gridstack/dist/gridstack.min.css";
+@import "~toastr/build/toastr.min.css";
+
+@import "~admin-lte/dist/css/adminlte.min.css";
+@import "~bootstrap/dist/css/bootstrap.min.css";
+@import '~@fortawesome/fontawesome-free/css/all.css';
+@import '~overlayscrollbars/css/OverlayScrollbars.css';
+@import '~datatables.net-bs5/css/dataTables.bootstrap5.min.css';
+
+/* Bootstrap 5 compatibility overrides for AdminLTE 3 */
+.nav-sidebar .nav-link p {
+    margin-bottom: 0;
+}
+.card-header::after, .card-body::after, .card-footer::after {
+    display: none;
+}
+.form-group {
+    margin-bottom: 1rem;
+}

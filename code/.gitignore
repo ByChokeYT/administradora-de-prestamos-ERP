@@ -1,0 +1,15 @@
+/node_modules
+/public/storage
+Homestead.yaml
+Homestead.json
+.idea/
+public/uploads/temporary/
+resources/views/themes/
+storage/updates/
+update/
+vendor/
+loansystem.zip
+storage/installed
+.env
+.phpunit.result.cache
+/db_data

@@ -1,0 +1,22 @@
+# Entorno Laravel y Dependencias
+code/.env
+code/vendor/
+code/node_modules/
+code/public/storage
+code/storage/installed
+code/storage/updates/
+code/update/
+code/loansystem.zip
+code/.phpunit.result.cache
+
+# Base de datos local
+code/db_data/
+
+# IDEs y Editores
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
